@@ -126,8 +126,8 @@ params:
 
   # Comment
   comment:
-    type:  disqus # type disqus/gitalk/valine
-    disqus: yantonov # enter disqus shortname here
+    type:  # disqus # type disqus/gitalk/valine
+    disqus: # yantonov # enter disqus shortname here
     gitalk: # gitalk. https://gitalk.github.io/
       owner: #必须. GitHub repository 所有者，可以是个人或者组织。
       admin: #必须. GitHub repository 的所有者和合作者 (对这个 repository 有写权限的用户)。
