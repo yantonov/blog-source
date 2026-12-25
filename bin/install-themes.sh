@@ -9,7 +9,7 @@ cd themes
 THEME="hugo-theme-pure"
 if [ -d "${THEME}" ]; then
     echo "theme '${THEME}' is already exists"
-    exit 1;
+    exit 0
 fi
 
 git clone "git@github.com:yantonov/hugo-theme-pure.git"

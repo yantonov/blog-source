@@ -31,6 +31,8 @@ check:
 
 install:
 	@bin/install-themes.sh
+	@mkdir -p public
+	@if [ ! -d public/.git ]; then git clone "git@github.com:yantonov/yantonov.github.io.git" public; fi
 
 post:
 	@test -n "$(POST_HEAD)" || (echo "Usage: make post POST_HEAD=title"; exit 1)
